@@ -10,7 +10,7 @@ Audited with overspec, hand-slimmed guided by the flags, then tested for behavio
 | original | 5,814 | 18 | 20 | 126 |
 | slim | 1,525 | 0 | 0 | 4 |
 
-**74% cut**, paid every turn the file is in context. (Anthropic's own Claude Code system-prompt cut: ~80%.)
+**74% cut**, paid every turn the file is in context.
 
 ## 2. Behavioral equivalence (7 load-bearing probes, claude -p, ONLY-from-instructions)
 Original vs slim answers, side by side — **7/7 identical**:

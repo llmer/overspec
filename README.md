@@ -2,7 +2,7 @@
 
 A linter for over-specified `CLAUDE.md` / agent system-prompts. It flags the instructions a capable model no longer needs — the ones you can **delete**, not just relocate.
 
-Rides the "smarter models need less direction" thesis: Anthropic cut Claude Code's own system prompt ~80% because capable models don't need the volume. `overspec` measures that tax on *your* instructions.
+The "smarter models need less direction" thesis: as models get more capable, a lot of the instruction written for weaker ones becomes dead weight the model already handles by default. `overspec` measures that tax on *your* instructions.
 
 It's the delete-companion to [skill-slim](https://github.com/llmer/skill-slim) (which *relocates* `SKILL.md` weight to progressive-disclosure files). No dependencies beyond Python 3.
 
@@ -26,9 +26,9 @@ python3 overspec.py path/to/CLAUDE.md [more.md ...]
 
 JSON on stdout, a summary table at the end, sorted most-over-specified first.
 
-## Honest framing: it's a linter, not a magic "cut 80%" button
+## Honest framing: it's a linter, not a magic "delete-the-bloat" button
 
-`overspec` surfaces the *candidates*. It does **not** auto-compute your cut, because deleting over-specification is a judgment call — the same judgment that got Anthropic their 80%. Anyone claiming a tool auto-deletes N% of your prompt safely is overselling. The real value is the loop: **audit → slim → adversarial-review → restore the load-bearing few.**
+`overspec` surfaces the *candidates*. It does **not** auto-compute your cut, because deleting over-specification is a judgment call. Anyone claiming a tool auto-deletes N% of your prompt safely is overselling. The real value is the loop: **audit → slim → adversarial-review → restore the load-bearing few.**
 
 ## Proof (a real experiment, honest result)
 
