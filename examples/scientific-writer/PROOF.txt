@@ -1,0 +1,5 @@
+$ python3 overspec.py examples/scientific-writer/original.md examples/scientific-writer/slim.md
+
+=== summary (most over-specified first) ===
+scientific-writer/original.md    ~ 5814 tok  generic:  4  directives: 18  CAPS: 20  emph:126
+scientific-writer/slim.md        ~ 1686 tok  generic:  0  directives:  0  CAPS:  0  emph:  4
